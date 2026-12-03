@@ -3,6 +3,10 @@ name: Check All Solutions
 on:
   workflow_dispatch:
   push:
+    branches-ignore:
+    - main
+    tags:
+    - "**"
   schedule:
     - cron: '31 17 * 1,12 *'
 
